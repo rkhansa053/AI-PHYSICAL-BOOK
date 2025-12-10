@@ -1,0 +1,30 @@
+Module 1 – The Robotic Nervous System (ROS 2)
+
+Project: AI-Native Robotics Book + Integrated RAG Chatbot
+
+Target audience:
+- Robotics students, junior engineers, and AI developers learning ROS 2
+- Readers building humanoid-robot software systems
+
+Focus:
+- ROS 2 as the robotic nervous system
+- Nodes, Topics, Services, and real-time communication
+- Bridging Python AI agents to ROS 2 using rclpy
+- Understanding and using URDF for humanoid robots
+
+Success criteria:
+- Produces 2–3 Docusaurus-ready chapters
+- Each chapter: clear, modular, RAG-friendly sections
+- Includes diagrams (ASCII or markdown) and examples
+- Reader can explain how ROS 2 enables robot control
+- All technical claims accurate and verifiable
+
+Constraints:
+- Markdown format (#, ##, ### only)
+- No plagiarism; all explanations original
+- No vendor comparisons or hardware-specific tutorials
+- Avoid implementation-level code unless needed for clarity
+- Chapters must integrate cleanly with future modules
+
+Not building:
+- Full robot-control systems

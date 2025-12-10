@@ -1,0 +1,92 @@
+# Content Structure Contract for ROS 2 Nervous System Module
+
+## Chapter Specifications
+
+### Chapter 1: ROS 2 as the Robotic Nervous System
+- **File Path**: docs/modules/ros2-nervous-system/architecture.md
+- **Word Count**: 800-1200 words
+- **Heading Levels**: #, ##, ### only
+- **Required Sections**:
+  - Introduction to ROS 2 nervous system metaphor
+  - Core architecture concepts (nodes, topics, services)
+  - Communication patterns overview
+  - Real-time communication principles
+- **Academic Requirements**:
+  - Minimum 5 peer-reviewed citations
+  - Flesch-Kincaid grade level 10-12
+  - APA citation format
+- **RAG Optimization**:
+  - Short paragraphs (3-5 sentences max)
+  - Semantic headers for indexing
+  - Clear topic boundaries
+
+### Chapter 2: Robot Communication Patterns with ROS 2
+- **File Path**: docs/modules/ros2-nervous-system/communication.md
+- **Word Count**: 800-1200 words
+- **Heading Levels**: #, ##, ### only
+- **Required Sections**:
+  - Detailed node communication
+  - Topic-based publish/subscribe
+  - Service-based request/response
+  - rclpy Python integration
+- **Academic Requirements**:
+  - Minimum 5 peer-reviewed citations
+  - Flesch-Kincaid grade level 10-12
+  - APA citation format
+- **RAG Optimization**:
+  - Short paragraphs (3-5 sentences max)
+  - Semantic headers for indexing
+  - Clear topic boundaries
+
+### Chapter 3: Humanoid System Representation with URDF
+- **File Path**: docs/modules/ros2-nervous-system/urdf-integration.md
+- **Word Count**: 800-1200 words
+- **Heading Levels**: #, ##, ### only
+- **Required Sections**:
+  - URDF fundamentals
+  - Links and joints for humanoid robots
+  - Integration with ROS 2
+  - Best practices for humanoid modeling
+- **Academic Requirements**:
+  - Minimum 5 peer-reviewed citations
+  - Flesch-Kincaid grade level 10-12
+  - APA citation format
+- **RAG Optimization**:
+  - Short paragraphs (3-5 sentences max)
+  - Semantic headers for indexing
+  - Clear topic boundaries
+
+## Content Requirements
+
+### Academic Standards
+- All technical claims must be verifiable against official ROS 2 documentation
+- Minimum 50% peer-reviewed sources per chapter
+- Zero plagiarism with proper attribution
+- Consistent terminology across all chapters
+
+### Format Requirements
+- Markdown format with #, ##, ### heading hierarchy only
+- Docusaurus compatibility
+- RAG-friendly structure for vector database indexing
+- ASCII or markdown diagrams only
+
+### Quality Standards
+- Target audience: robotics students, junior engineers, AI developers
+- Academic clarity appropriate for computer science audience
+- Content must integrate cleanly with future modules
+- No vendor comparisons or hardware-specific tutorials
+
+## Validation Criteria
+
+### Chapter Acceptance
+- Word count within 800-1200 range
+- Proper citation count (minimum 5 per chapter)
+- Readability within Flesch-Kincaid grade 10-12
+- Technical accuracy verified against ROS 2 documentation
+- RAG-friendly formatting applied
+
+### Cross-Chapter Consistency
+- Consistent terminology across all chapters
+- Logical flow between chapters
+- Proper forward/backward references
+- Unified style and academic tone

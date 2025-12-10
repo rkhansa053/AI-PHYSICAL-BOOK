@@ -1,0 +1,54 @@
+facebook:
+  label: Facebook
+  permalink: /facebook
+  description: Facebook tag description
+
+hello:
+  label: Hello
+  permalink: /hello
+  description: Hello tag description
+
+docusaurus:
+  label: Docusaurus
+  permalink: /docusaurus
+  description: Docusaurus tag description
+
+hola:
+  label: Hola
+  permalink: /hola
+  description: Hola tag description
+
+ai-robotics:
+  label: AI Robotics
+  permalink: /ai-robotics
+  description: Articles about AI integration in robotics
+
+humanoid-robots:
+  label: Humanoid Robots
+  permalink: /humanoid-robots
+  description: Articles about humanoid robot design and control
+
+ros2:
+  label: ROS 2
+  permalink: /ros2
+  description: Articles about Robot Operating System 2
+
+machine-learning:
+  label: Machine Learning
+  permalink: /machine-learning
+  description: Articles about ML applications in robotics
+
+digital-twin:
+  label: Digital Twin
+  permalink: /digital-twin
+  description: Articles about digital twin technology in robotics
+
+ai-integration:
+  label: AI Integration
+  permalink: /ai-integration
+  description: Articles about integrating AI with robotic systems
+
+vision-language-action:
+  label: Vision-Language-Action
+  permalink: /vision-language-action
+  description: Articles about VLA systems in robotics
